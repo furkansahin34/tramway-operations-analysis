@@ -1,0 +1,9 @@
+model,test_year,train_months,mape_monthly_pct,worst_month_pct,year_total_error_pct,inside_80pct_range
+Seasonal naive,2024,24,6.0,12.91,2.78,10
+Seasonal naive + drift,2024,24,13.02,18.93,11.86,3
+ETS,2024,24,5.79,12.51,4.62,3
+SARIMA,2024,24,8.74,13.76,6.87,9
+Seasonal naive,2025,36,7.01,13.42,6.97,11
+Seasonal naive + drift,2025,36,3.41,9.31,3.08,12
+ETS,2025,36,2.09,4.55,1.45,12
+SARIMA,2025,36,6.73,11.26,6.59,12

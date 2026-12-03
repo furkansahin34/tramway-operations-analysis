@@ -1,0 +1,9 @@
+year,kind,riders,trips_actual,riders_per_trip_actual,riders_lo80,riders_hi80,trips_keep_2025_crowding,trips_keep_2025_crowding_lo80,trips_keep_2025_crowding_hi80,trips_back_to_2022_crowding,riders_per_trip_if_trips_stay_2025,riders_per_trip_if_trips_stay_2025_lo80,riders_per_trip_if_trips_stay_2025_hi80
+2021,actual,42656458.0,127522.0,334.5,,,,,,,,,
+2022,actual,61120338.0,145597.0,419.8,,,,,,,,,
+2023,actual,65815848.0,145769.0,451.5,,,,,,,,,
+2024,actual,64506636.0,142715.0,452.0,,,,,,,,,
+2025,actual,60244525.0,135550.0,444.4,,,,,,,,,
+2026,forecast,58052277.8,,,55964160.0,60227508.8,130617.5,125919.2,135511.7,138288.5,428.3,412.9,444.3
+2027,forecast,57773133.9,,,53190421.6,62435786.5,129989.4,119678.3,140480.3,137623.5,426.2,392.4,460.6
+2028,forecast,57773925.4,,,51776637.0,64249111.6,129991.2,116497.3,144560.3,137625.4,426.2,382.0,474.0
